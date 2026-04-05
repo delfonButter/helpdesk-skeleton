@@ -1,0 +1,118 @@
+:root{
+    --primary-color: #00447c;
+    --bg-color: #f0f4f8;
+    --surface-color: #fff;
+    --text-color: #333;
+    --border-color: #cbd5e1;
+    --primary-hover: #002b4d;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+form{
+    margin: 0 auto;
+    padding: 1.875rem;
+    background-color: var(--surface-color);
+    display: flex;
+    flex-direction: column;
+    gap: .9375rem;
+    border-radius: .5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, .1);
+    width: 100%;
+    max-width: 400px;
+}
+
+input{
+    padding: .625rem;
+    border: 1px solid var(--border-color);
+    border-radius: .25rem;
+    width: 100%;
+}
+
+button{
+    padding: .75rem;
+    border: none;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: .25rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: var(--primary-hover);
+}
+
+.input-wrapper{
+    position: relative;
+    width: 100%;
+    color: var(--text-color);
+}
+
+.info-icon{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 2rem;
+}
+
+.card{
+    background-color: var(--surface-color);
+    padding: .5rem;
+    border-radius: .5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+    border-top: 4px solid var(--primary-color);
+}
+
+.alert-box {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem; 
+    background-color: #fff3cd;
+    border: 1px solid #ffe69c;
+    color: #664d03;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+    form {
+        max-width: 500px;
+        padding: 2.5rem;
+    }
+
+    .dashboard {
+        grid-template-columns: repeat(3, 1fr); 
+    }
+
+    .alert-box {
+        flex-direction: row; 
+        text-align: left;
+        gap: 1.5rem; 
+    }
+}
